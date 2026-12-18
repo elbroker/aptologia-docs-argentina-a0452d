@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina — Aptología (610 estudios)
+# Estudios de vivienda: Argentina — Aptología (611 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -179,6 +179,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Confluencia (Argentina) vs Rio Grande (Brasil): Confluencia (Argentina) es 2,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-argentina-a0452d.readthedocs.io/es/latest/comparar-venta-confluencia-ar-vs-rio-grande-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-rio-grande-br>
 - [Venta en Confluencia (Argentina) vs Vicente López (Argentina): Vicente López (Argentina) es 1,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-argentina-a0452d.readthedocs.io/es/latest/comparar-venta-confluencia-vs-vicente-lopez) — estudio: <https://www.aptologia.com/estudios/comparar-venta-confluencia-vs-vicente-lopez>
 - [Venta en Costa Azul (Argentina) vs Lyon (Francia): Lyon (Francia) es 7,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-argentina-a0452d.readthedocs.io/es/latest/comparar-venta-costa-azul-ar-vs-lyon-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-costa-azul-ar-vs-lyon-fr>
+- [Venta en Costa Azul (Argentina) vs Maia (Portugal): Maia (Portugal) es 8,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-argentina-a0452d.readthedocs.io/es/latest/comparar-venta-costa-azul-ar-vs-maia-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-costa-azul-ar-vs-maia-pt>
 - [Venta en Costa Azul (Argentina) vs Mar del Tuyú (Argentina): Costa Azul (Argentina) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-argentina-a0452d.readthedocs.io/es/latest/comparar-venta-costa-azul-vs-mar-del-tuyu) — estudio: <https://www.aptologia.com/estudios/comparar-venta-costa-azul-vs-mar-del-tuyu>
 - [Venta en Costa Azul (Argentina) vs Ourém (Portugal): Ourém (Portugal) es 6,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-argentina-a0452d.readthedocs.io/es/latest/comparar-venta-costa-azul-ar-vs-ourem-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-costa-azul-ar-vs-ourem-pt>
 - [Venta en Costa Azul (Argentina) vs Salta (Argentina): Salta (Argentina) es 2,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-argentina-a0452d.readthedocs.io/es/latest/comparar-venta-costa-azul-vs-salta) — estudio: <https://www.aptologia.com/estudios/comparar-venta-costa-azul-vs-salta>
